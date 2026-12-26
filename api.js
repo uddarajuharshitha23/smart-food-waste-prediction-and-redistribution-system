@@ -1,5 +1,5 @@
 
-const API_URL = 'http://localhost:5000';
+const API_URL = '';
 
 export async function getDonations() {
   const response = await fetch(`${API_URL}/api/donations`);
